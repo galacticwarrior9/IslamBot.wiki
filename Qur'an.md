@@ -30,7 +30,7 @@ For example, to send verses 255 to 260 of the second chapter of the Qur'an (Sura
 
 You can use the `-aquran` command to send passages from the Qur'an in Arabic. This command is identical to `-quran`, except it does not accept a translation parameter.
 
-For example, to send the entirety of Surah al-Fatiha in Arabic (verses 1-7), type:
+For example, to send the whole of Surah al-Fatiha in Arabic (verses 1-7), type:
 
 ```python
 -aquran 1:1-7
