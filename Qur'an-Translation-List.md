@@ -70,8 +70,6 @@ These are to be used with `-quran` and `-settranslation`.
 
 `bubenheim` (A. S. F. Bubenheim and N. Elyas)
 
-`sabiq` (The Sabiq Company)
-
 
 ##
 **Divehi** *(Maldivian)*
@@ -156,6 +154,8 @@ These are to be used with `-quran` and `-settranslation`.
 `indonesian` (Ministry of Religious Affairs)
 
 `fahad.in` (King Fahad Quran Complex)
+
+`sabiq` (The Sabiq Company)
 
 ##
 **Italian**
