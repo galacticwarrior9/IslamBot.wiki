@@ -6,7 +6,7 @@ Need help? [Join the support server](https://discord.gg/CDuTHeg).
 
 * Send passages from the Qur'an, with [100+ translations](https://github.com/galacticwarrior9/IslamBot/wiki/Qur%27an-Translation-List) available.
 * Send hadith in English and Arabic from [sunnah.com](https://sunnah.com).
-* Send passages from dozens of [tafasir](https://github.com/galacticwarrior9/IslamBot/wiki/Tafsir-List) - 9 in English and 50+ in Arabic.
+* Send passages from dozens of tafasir - [9 in English and 50+ in Arabic](https://github.com/galacticwarrior9/IslamBot/wiki/Tafsir-List).
 * Retrieve the prayer times for any specified location, with the ability to configure reminders.
 * View duas from Fortress of the Muslim.
 * Convert between Hijri and Gregorian calendars.
