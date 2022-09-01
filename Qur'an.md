@@ -1,37 +1,60 @@
-The `-quran` command allows you to send passages from the Qur'an. 
+## /quran
 
-You can optionally specify the translation to use. [Click here for a list of translations.](https://github.com/galacticwarrior9/IslamBot/wiki/Qur%27an-Translation-List)
+The `/quran` command sends verses from the Qur'an using an optional [translation](https://github.com/galacticwarrior9/IslamBot/wiki/Qur%27an-Translation-List). If no translation is specified, the verses will be sent in English.
 
-### Sending a single verse
 
 ```python
--quran <surah number>:<verse number> <optional translation> 
+/quran <surah name or number> <verse number> <optional translation> 
 ```
 
-For example, to send the second verse of the first chapter of the Qur'an (Surah al-Fatiha) using the translation of Mustafa Khattab, type:
+For example, to send the second verse of Surah al-Fatihah (i.e. the first surah) using Dr Mustafa Khattab's translation:
 
 ```python
--quran 1:2 khattab
+/quran 1 2 khattab
 ```
 
-### Sending multiple verses
-```python
--quran <surah number>:<first verse number>-<last verse number> <optional translation>
-```
-
-For example, to send verses 255 to 260 of the second chapter of the Qur'an (Surah al-Baqarah), type:
+To send multiple verses, we just need to specify the last verse to send. Suppose we now wanted to send verses 2 to 7:
 
 ```python
--quran 2:255-260
+/quran 1 2 7 khattab
 ```
 
 
-### Sending verses in Arabic
 
-You can use the `-aquran` command to send passages from the Qur'an in Arabic. This command is identical to `-quran`, except it does not accept a translation parameter.
+## /aquran
 
-For example, to send the whole of Surah al-Fatiha in Arabic (verses 1-7), type:
+`/aquran` is identical to `/quran`, but sends the verses in Arabic and therefore does not use a translation parameter.
+
+Suppose we wanted to send verses 5-7 of Surah al-Fatihah (i.e. the first surah) in Arabic. We would use the following command: 
 
 ```python
--aquran 1:1-7
+/aquran 1 5 7
 ```
+
+## Random Verses
+
+`/rquran <optional translation>` and `/raquran` send a random translated and Arabic verse, respectively. 
+
+For example, to send a random verse in Turkish:
+```python
+/rquran turkish
+```
+
+## Surah
+
+`/surah` sends basic information about a surah: its number of verses, revelation location and the order in which it was revealed. 
+
+```python
+/surah <surah name or number>
+```
+
+
+## Morphology
+
+`/morphology` sends information about the morphology of a word in the Qur'an, and its syntax if the data is available.
+
+```python
+/morphology <surah name or number> <verse> <order of word within verse>
+```
+
+![Morphology](https://i.gyazo.com/f5512c5554884894b406ee6e202ae49a.png)
