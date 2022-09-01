@@ -31,7 +31,7 @@ Suppose we wanted to send verses 5-7 of Surah al-Fatihah (i.e. the first surah) 
 /aquran 1 5 7
 ```
 
-## Random Verses
+## Random Verses (/rquran and /raquran)
 
 `/rquran <optional translation>` and `/raquran` send a random translated and Arabic verse, respectively. 
 
@@ -40,7 +40,7 @@ For example, to send a random verse in Turkish:
 /rquran turkish
 ```
 
-## Surah
+## /surah
 
 `/surah` sends basic information about a surah: its number of verses, revelation location and the order in which it was revealed. 
 
@@ -49,7 +49,7 @@ For example, to send a random verse in Turkish:
 ```
 
 
-## Morphology
+## /morphology
 
 `/morphology` sends information about the morphology of a word in the Qur'an, and its syntax if the data is available.
 
