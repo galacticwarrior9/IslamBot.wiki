@@ -1,9 +1,10 @@
-# Command Categories
+# Help Categories
 - [[Qur'an]] 
 - [[Hadith]]
-- [[Tafsir]] 
 - [[Prayer Times]]
+- [[Tafsir]] 
 - [[Dua]]
+- [[Mushaf]]
 - [[Calendar]]
 # Lists
 - [[Qur'an Translation List]]
