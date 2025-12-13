@@ -4,6 +4,8 @@ These are to be used with `/quran` and `/settranslation`.
 
 **For example**: `/settranslation sahih`
 
+***
+
 ##
 **Amazigh**
 
