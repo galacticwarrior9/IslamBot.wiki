@@ -1,8 +1,8 @@
-These are to be used with `-quran` and `-settranslation`.
+These are to be used with `/quran` and `/settranslation`.
 
-**For example**: `-quran 1:1 khattab`
+**For example**: `/quran 1:1 sahih`
 
-**For example**: `-settranslation khattab`
+**For example**: `/settranslation sahih`
 
 ##
 **Amazigh**
