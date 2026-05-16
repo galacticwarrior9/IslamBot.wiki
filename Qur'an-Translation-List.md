@@ -82,8 +82,6 @@ These are to be used with `/quran` and `/settranslation`.
 
 `haleem` (Prof. Muhammad A. S. Abdel Haleem, *default*)
 
-`khattab` (Dr. Mustafa Khattab, *The Clear Qur'an*)
-
 `bridges` (Fadel Soliman, *Bridges' Translation of the Ten Qira'at of the Noble Qur'an*)
 
 `pickthall` (Muhammad Marmaduke William Pickthall)
